@@ -1,0 +1,53 @@
+
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lexend', sans-serif;
+    
+}
+
+   
+.hero-bg {
+    background: linear-gradient(to top, rgba(17, 24, 39, 0.8) 0%, rgba(79, 70, 229, 0.5) 100%), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.blinking-cursor {
+    animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+    from, to { border-right-color: transparent; }
+    50% { border-right-color: orange; }
+}
+
+
+.modal { 
+    transition: opacity 0.3s ease, visibility 0.3s ease; 
+}
+.modal-content { 
+    transition: transform 0.3s ease; 
+}
+
+
+.btn-glow:hover {
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+    transform: translateY(-2px);
+}
+
+.contact-section {
+    transition: opacity 0.3s ease, visibility 0.3s ease !important;
+    opacity: 0;
+    visibility: hidden;
+}
+.contact-section.opacity-100 {
+    opacity: 1;
+    visibility: visible;
+}
+.contact-section.opacity-0 {
+    opacity: 0;
+    visibility: hidden;
+}
